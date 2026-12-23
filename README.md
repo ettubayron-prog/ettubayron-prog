@@ -1,4 +1,4 @@
-Hi, I'm Bayron. I'm a first-year CIS student at BMCC (CUNY) in New York, and I build tools for money and school.
+Hi, I'm Bayron. I'm a first-year CIS student at BMCC (CUNY) in New York, and I build tools to make my own life easier, and other students' too.
 
 I'm looking for summer 2027 internships in finance and tech.
 
