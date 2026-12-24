@@ -4,7 +4,7 @@ I'm looking for summer 2027 internships in finance and tech.
 
 ### What I've built
 
-**[CUNY Perks](https://cuny-perks.vercel.app)**: a searchable guide to free and discounted perks for CUNY students. Each one links to its official source. [Code](https://github.com/ettubayron-prog/cuny-perks)
+**[Already Yours](https://alreadyyours.vercel.app)**: a searchable guide to free and discounted perks for CUNY students. Each one links to its official source. [Code](https://github.com/ettubayron-prog/cuny-perks)
 
 **[Money Coach](https://github.com/ettubayron-prog/money-coach-app)**: a budgeting app I use for my own money. It imports my bank data and warns me before a bill is due. The public copy uses sample data.
 
