@@ -1,10 +1,10 @@
 Hi, I'm Bayron. I'm a first-year CIS student at BMCC (CUNY) in New York, and I build tools to make my own life easier, and other students' too.
 
-I'm looking for summer 2027 internships in finance and tech.
+I'm looking for a summer 2027 internship. I'm open to any field.
 
 ### What I've built
 
-**[Already Yours](https://alreadyyours.vercel.app)**: a searchable guide to free and discounted perks for CUNY students. Each one links to its official source. [Code](https://github.com/ettubayron-prog/cuny-perks)
+**[Already Yours](https://alreadyyours.vercel.app)**: a searchable guide to free and discounted perks for CUNY students. Each one links to its official source. [Code](https://github.com/ettubayron-prog/already-yours)
 
 **[Money Coach](https://github.com/ettubayron-prog/money-coach-app)**: a budgeting app I use for my own money. It imports my bank data and warns me before a bill is due. The public copy uses sample data.
 
